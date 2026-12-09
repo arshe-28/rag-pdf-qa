@@ -1,4 +1,22 @@
+# Python
 .venv/
 __pycache__/
 *.pyc
+
+# Environment variables
 .env
+
+# Frontend dependencies
+node_modules/
+
+# Uploaded documents
+documents/
+
+# Archives
+*.zip
+
+# Build files
+dist/
+build/
+
+.vscode/
